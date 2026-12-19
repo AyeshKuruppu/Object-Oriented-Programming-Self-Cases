@@ -1,0 +1,4 @@
+interface BillLabel {
+
+     void printBill();
+}
